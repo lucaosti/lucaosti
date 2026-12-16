@@ -2,8 +2,7 @@
 
 <p align="center">
   M.Sc. student in Computer Engineering (Artificial Intelligence) at Politecnico di Torino<br/>
-  Visiting Researcher at Saint Louis University · AI Division Leader at BitPolito<br/>
-  Interests: AI for embedded systems and networking
+  Visiting Researcher at Saint Louis University · AI Division Leader at BitPolito
 </p>
 
 <p align="center">
@@ -25,19 +24,19 @@ Positions, education and publications are kept up to date on the [website](https
 - [`StaffScheduler`](https://github.com/lucaosti/StaffScheduler)
   <details>
     <summary><i>Staff scheduling platform based on optimization algorithms</i></summary>
-    Collaborative project aimed at optimizing staff scheduling. Developed “StaffScheduler”, a platform that permits managers to efficiently allocate shifts and track employee availability based on personal preferences.
+    Personal project, open to contributions, aimed at optimizing staff scheduling. Developed “StaffScheduler”, a platform that permits managers to efficiently allocate shifts and track employee availability based on personal preferences.
   </details>
 
 - [`Bitcoin Academy`](https://github.com/BitPolito/bitcoin-academy)
   <details>
-    <summary><i>Educational initiative on Bitcoin and blockchain technology</i></summary>
+    <summary><i>Local-first AI tutor for Bitcoin study material (BitPolito)</i></summary>
     BitPolito Academy is an open-source, local-first AI tutor that turns Bitcoin study materials into structured, interactive learning paths with lessons, quizzes, and progress tracking.
   </details>
 
 - [`Verilocal`](https://github.com/Verilocal)
   <details>
-    <summary><i>Decentralized crypto adoption platform (5-member team)</i></summary>
-    Collaborative project aimed at promoting the use of cryptocurrencies among local businesses in Lugano, Switzerland. Developed “Verilocal”, a platform that connects crypto-friendly merchants with users, facilitating real-world adoption through verified listings and geo-localized discovery.
+    <summary><i>Prototype that promotes Bitcoin payments at local businesses in Lugano (4-member team)</i></summary>
+    Built in two days at the Plan B hackathon in Lugano, Switzerland. “Verilocal” shows the local businesses that accept Bitcoin on an interactive map, with promotions and recommendations.
   </details>
 
 
@@ -67,7 +66,7 @@ Positions, education and publications are kept up to date on the [website](https
 - [`Computer Architectures`](https://github.com/lucaosti/ComputerArchitectures-project)
   <details>
     <summary><i>Pac-Man simulator in C and Assembly</i></summary>
-    Developed a Pac-Man-style game simulator by combining low-level logic in C with custom assembler microprogramming targeting a simplified CPU architecture.
+    Developed a Pac-Man-style game simulator by combining low-level logic in C with assembly routines for a simplified CPU architecture.
   </details>
 
 - [`Web Applications`](https://github.com/lucaosti/WebApplications-project)
@@ -79,7 +78,7 @@ Positions, education and publications are kept up to date on the [website](https
 
 - [`Software Engineering`](https://github.com/lucaosti/SoftwareEngineering-project)
   <details>
-    <summary><i>Distributed monitoring system for geophysical networks (4 members)</i></summary>
+    <summary><i>Layered backend for geophysical sensor networks (4 members)</i></summary>
     Team project simulating real-world software engineering workflows.
     Developed "GeoControl", a layered system for sensor data collection and visualization.
     Backend written in TypeScript, secured with token-based API authentication, and documented via Swagger.
@@ -89,7 +88,7 @@ Positions, education and publications are kept up to date on the [website](https
 - [`Human Computer Interaction`](https://github.com/lucaosti/HumanComputerInteraction-project)
   <details>
     <summary><i>Virtual Podium – Adaptive Feedback System for Public Speakers (3-member team)</i></summary>
-    Developed "Virtual Podium", an application that assists public speakers by providing real-time feedback on posture and speech pace. Compatible with both smartphones and VR headsets.
+    Developed "Virtual Podium", an application that assists public speakers by providing real-time feedback on posture and speech pace. Runs on Meta Quest headsets, with an Android app for session management.
     The development process started with user interviews to identify user needs, followed by paper prototyping and then digital prototyping to refine usability and interaction design.
   </details>
 
