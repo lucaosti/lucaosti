@@ -35,8 +35,8 @@ Positions, education and publications are kept up to date on the [website](https
 
 - [`Verilocal`](https://github.com/Verilocal)
   <details>
-    <summary><i>Prototype that promotes Bitcoin payments at local businesses in Lugano (4-member team)</i></summary>
-    Built in two days at the Plan B hackathon in Lugano, Switzerland. “Verilocal” shows the local businesses that accept Bitcoin on an interactive map, with promotions and recommendations.
+    <summary><i>Mockup that promotes Bitcoin payments at local businesses in Lugano (4-member team)</i></summary>
+    Built in two days at the Plan B hackathon in Lugano, Switzerland. An interactive map of local businesses, a promotion system for Bitcoin payments and a page of local events. Recommendations, the payment button and the Pubky sign-in were simulated for the demo.
   </details>
 
 
@@ -53,7 +53,7 @@ Positions, education and publications are kept up to date on the [website](https
  - [`6D-Pose-Estimation`](https://github.com/lucaosti/6D-Pose-Estimation)
     <details>
       <summary><i>6D Pose Estimation project (4-member team)</i></summary>
-      We explore and compare multiple approaches for 6D object pose estimation, ranging from RGB-only methods (ResNet with pinhole camera model) to RGB-D fusion techniques. Implementations include MLP-based residual learning, DenseFusion with iterative refinement, keypoint voting (PVN3D), and bidirectional fusion (FFB6D), analyzing trade-offs between accuracy, computational cost, and modality integration strategies.
+      Measures an RGB-only baseline and a residual model that corrects a geometric estimate from depth, on LineMOD, and compares them with the published results of DenseFusion, PVN3D and FFB6D.
   </details>
 
 - [`Rust Project`](https://github.com/lucaosti/Rust-project)
